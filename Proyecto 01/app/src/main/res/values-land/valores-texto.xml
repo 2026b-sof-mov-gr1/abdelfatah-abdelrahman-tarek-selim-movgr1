@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="saludo">¡Hola! ¿Cómo estás?</string>
+
+    <color name="app_text">#FFFFFF</color>
+    <color name="app_background">#52796F</color>
+</resources>
