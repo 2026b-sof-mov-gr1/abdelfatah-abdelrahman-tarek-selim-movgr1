@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "SmartGuide AI",
+    "slug": "smartguide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F8F7FF",
+    "android": {
+      "package": "com.smartguide.ai",
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "backgroundColor": "#6750E8"
+      }
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
