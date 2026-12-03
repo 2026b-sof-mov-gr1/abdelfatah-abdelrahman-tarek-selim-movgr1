@@ -3,10 +3,10 @@ import { StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors, screen } from '../styles/theme';
 
-export default function SettingsScreen() {
+export default function TalleresScreen() {
   return (
     <SafeAreaView style={screen} edges={['top']}>
-      <Text style={styles.header}>Ajustes</Text>
+      <Text style={styles.header}>Talleres</Text>
       <View style={styles.card}>
         <MaterialCommunityIcons name="robot-outline" size={36} color={colors.primary} />
         <Text style={styles.title}>SmartGuide AI</Text>

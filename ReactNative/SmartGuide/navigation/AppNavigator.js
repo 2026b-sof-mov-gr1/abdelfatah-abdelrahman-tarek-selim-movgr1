@@ -9,7 +9,7 @@ import ChatScreen from '../screens/ChatScreen';
 import HistoryScreen from '../screens/HistoryScreen';
 import ModelsScreen from '../screens/ModelsScreen';
 import ProductsScreen from '../screens/ProductsScreen';
-import SettingsScreen from '../screens/SettingsScreen';
+import TalleresScreen from '../screens/TalleresScreen';
 import { colors } from '../styles/theme';
 
 const Stack = createNativeStackNavigator();
@@ -36,8 +36,8 @@ function HomeStack() {
           headerLeft: () => (
             <Pressable
               accessibilityRole="button"
-              accessibilityLabel="Abrir ajustes"
-              onPress={() => navigation.getParent()?.navigate('Ajustes')}
+              accessibilityLabel="Abrir talleres"
+              onPress={() => navigation.getParent()?.navigate('Talleres')}
               hitSlop={8}
               style={({ pressed }) => ({ marginLeft: 8, opacity: pressed ? 0.5 : 1 })}
             >
@@ -102,9 +102,9 @@ export default function AppNavigator() {
         options={{ tabBarLabel: 'Historial', tabBarIcon: tabIcon('history') }}
       />
       <Tab.Screen
-        name="Ajustes"
-        component={SettingsScreen}
-        options={{ tabBarLabel: 'Ajustes', tabBarIcon: tabIcon('cog-outline') }}
+        name="Talleres"
+        component={TalleresScreen}
+        options={{ tabBarLabel: 'Talleres', tabBarIcon: tabIcon('cards-outline') }}
       />
     </Tab.Navigator>
   );
